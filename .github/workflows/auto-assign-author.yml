@@ -1,0 +1,13 @@
+name: Auto Assign Author
+
+on:
+  pull_request:
+    types: [opened]
+
+jobs:
+  auto-assign-author:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: toin-z/auto-assign-author-action@v1.0.0
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}

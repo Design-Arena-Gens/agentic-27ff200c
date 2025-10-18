@@ -1,0 +1,16 @@
+name: Update renovate
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-renovate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update renovate
+        uses: ja-he/update-renovate@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

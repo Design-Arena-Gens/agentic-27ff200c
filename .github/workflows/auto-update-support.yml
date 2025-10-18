@@ -1,0 +1,16 @@
+name: Auto Update Support
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-support:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update support
+        uses: ja-he/auto-update-support@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

@@ -1,0 +1,16 @@
+name: Auto Update Discussion Forms
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-discussion-forms:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update discussion forms
+        uses: ja-he/auto-update-discussion-forms@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

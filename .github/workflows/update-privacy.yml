@@ -1,0 +1,16 @@
+name: Update privacy
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-privacy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update privacy
+        uses: ja-he/update-privacy@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

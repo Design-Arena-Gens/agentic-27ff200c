@@ -1,0 +1,16 @@
+name: Update changelog
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-changelog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update changelog
+        uses: ja-he/update-changelog@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

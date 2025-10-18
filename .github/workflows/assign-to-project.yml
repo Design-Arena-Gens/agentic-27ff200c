@@ -1,0 +1,17 @@
+name: Assign to project
+
+on:
+  issues:
+    types: [opened]
+  pull_request:
+    types: [opened]
+
+jobs:
+  assign_one_project:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Assign to project
+        uses: srggrs/assign-one-project-github-action@1.2.1
+        with:
+          project: 'https://github.com/users/gemini/projects/1'
+          github_token: ${{ secrets.PAT }}

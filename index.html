@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>macOS Web</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="desktop">
+        <div id="menu-bar">
+            <div class="left">
+                <div class="menu-item apple-logo">
+                    <img src="images/apple-logo.png" alt="Apple Logo" class="apple-logo-img">
+                </div>
+                <div class="menu-item app-name">
+                    <strong>Finder</strong>
+                </div>
+                <div class="menu-item">File</div>
+                <div class="menu-item">Edit</div>
+                <div class="menu-item">View</div>
+                <div class="menu-item">Go</div>
+                <div class="menu-item">Window</div>
+                <div class="menu-item">Help</div>
+            </div>
+            <div class="right">
+                <div class="menu-item"><img src="images/wifi.png" class="menu-bar-icon" /></div>
+                <div class="menu-item"><img src="images/battery.png" class="menu-bar-icon" /></div>
+                <div class="menu-item"><img src="images/control-center.png" class="menu-bar-icon" /></div>
+                <div class="menu-item" id="date-time"></div>
+            </div>
+        </div>
+
+        <div id="dock">
+            <div class="dock-item" data-app="finder">
+                <img src="images/finder.png" alt="Finder">
+                <span class="tooltip">Finder</span>
+            </div>
+            <div class="dock-item" data-app="calculator">
+                <img src="images/calculator.png" alt="Calculator">
+                <span class="tooltip">Calculator</span>
+            </div>
+            <div class="dock-item" data-app="notepad">
+                <img src="images/notes.png" alt="Notepad">
+                <span class="tooltip">Notepad</span>
+            </div>
+            <div class="dock-item" data-app="terminal">
+                <img src="images/terminal.png" alt="Terminal">
+                <span class="tooltip">Terminal</span>
+            </div>
+        </div>
+    </div>
+
+    <script async src="https://ga.jspm.io/npm:es-module-shims@1.5.1/dist/es-module-shims.js"></script>
+    <script src="js/main.js" type="module"></script>
+</body>
+</html>

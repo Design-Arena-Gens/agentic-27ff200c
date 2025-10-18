@@ -1,0 +1,16 @@
+name: Auto Update First PR Comment
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-first-pr-comment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update first-pr-comment
+        uses: ja-he/auto-update-first-pr-comment@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

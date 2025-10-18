@@ -1,0 +1,17 @@
+name: Auto Update Gist
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-gist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update Gist
+        uses: ja-he/auto-update-gist@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}
+          gist-id: ${{ secrets.GIST_ID }}

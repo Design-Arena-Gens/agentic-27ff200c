@@ -1,0 +1,16 @@
+name: Auto Update First PR Title
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-first-pr-title:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update first-pr-title
+        uses: ja-he/auto-update-first-pr-title@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

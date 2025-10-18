@@ -1,0 +1,16 @@
+name: Update security
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update security
+        uses: ja-he/update-security@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

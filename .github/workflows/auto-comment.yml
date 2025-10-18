@@ -1,0 +1,19 @@
+name: Auto Comment
+
+on:
+  issues:
+    types: [opened]
+  pull_request:
+    types: [opened]
+
+jobs:
+  auto-comment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: dessant/auto-comment-action@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          issue-comment: >
+            Thanks for opening this issue!
+          pr-comment: >
+            Thanks for opening this pull request!

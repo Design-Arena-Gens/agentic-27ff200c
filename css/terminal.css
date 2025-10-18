@@ -1,0 +1,35 @@
+.terminal {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    font-family: 'Menlo', 'Monaco', monospace;
+    font-size: 14px;
+    height: 100%;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.terminal-output {
+    white-space: pre-wrap;
+}
+
+.terminal-input-line {
+    display: flex;
+}
+
+.prompt {
+    color: #8f8;
+    margin-right: 10px;
+}
+
+.terminal-input {
+    background: none;
+    border: none;
+    color: #fff;
+    flex-grow: 1;
+    font-family: 'Menlo', 'Monaco', monospace;
+    font-size: 14px;
+}
+
+.terminal-input:focus {
+    outline: none;
+}

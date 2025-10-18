@@ -1,0 +1,14 @@
+name: Auto Request Review
+
+on:
+  pull_request:
+    types: [opened]
+
+jobs:
+  auto-request-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: toin-z/auto-reviewer-assign-action@v1.0.0
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          reviewers: '["gemini"]'

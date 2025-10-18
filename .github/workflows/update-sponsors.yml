@@ -1,0 +1,15 @@
+name: Update sponsors
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+
+jobs:
+  update-sponsors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update sponsors
+        uses: ja-he/update-sponsors@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

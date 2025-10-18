@@ -1,0 +1,33 @@
+.notepad {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #fff;
+}
+
+.notepad-header {
+    display: flex;
+    background-color: #f0f0f0;
+    padding: 5px;
+    border-bottom: 1px solid #ccc;
+}
+
+.notepad-header button {
+    background: none;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.notepad-header button:hover {
+    background-color: #e0e0e0;
+}
+
+.notepad-body {
+    flex-grow: 1;
+    border: none;
+    padding: 10px;
+    font-family: 'San Francisco', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 14px;
+    resize: none;
+}

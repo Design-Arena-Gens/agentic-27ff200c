@@ -1,0 +1,16 @@
+name: Auto Update Version
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-version:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update version
+        uses: ja-he/auto-update-version@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

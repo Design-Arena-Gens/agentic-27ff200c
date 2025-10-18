@@ -1,0 +1,16 @@
+name: Auto Update Auto Assign Reviewer
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-auto-assign-reviewer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update auto-assign-reviewer
+        uses: ja-he/auto-update-auto-assign-reviewer@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

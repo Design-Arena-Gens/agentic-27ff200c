@@ -1,0 +1,16 @@
+name: Update CODEOWNERS
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-codeowners:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update CODEOWNERS
+        uses: ja-he/update-codeowners@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

@@ -1,0 +1,16 @@
+name: Auto Update Release Drafter
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-release-drafter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update release drafter
+        uses: ja-he/auto-update-release-drafter@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

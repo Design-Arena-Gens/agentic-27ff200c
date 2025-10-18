@@ -1,0 +1,16 @@
+name: Update funding
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-funding:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update funding
+        uses: ja-he/update-funding@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

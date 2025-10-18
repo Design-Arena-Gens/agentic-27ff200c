@@ -1,0 +1,22 @@
+'bug':
+  - 'bug'
+  - 'fix'
+  - 'issue'
+
+'documentation':
+  - 'documentation'
+  - 'docs'
+
+'enhancement':
+  - 'enhancement'
+  - 'feature'
+  - 'improvement'
+
+'question':
+  - 'question'
+  - 'help'
+
+'wontfix':
+  - 'wontfix'
+  - 'invalid'
+  - 'duplicate'

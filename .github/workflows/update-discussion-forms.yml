@@ -1,0 +1,16 @@
+name: Update discussion forms
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-discussion-forms:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update discussion forms
+        uses: ja-he/update-discussion-forms@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

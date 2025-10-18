@@ -1,0 +1,17 @@
+name: Discussion
+on:
+  discussion:
+    types: [created, edited]
+
+jobs:
+  discussion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Close discussion
+        uses: dessant/close-discussion-action@v2
+        with:
+          discussion-number: ${{ github.event.discussion.number }}
+          comment: >
+            This discussion has been automatically closed.
+            Please open an issue or pull request instead.

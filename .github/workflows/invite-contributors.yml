@@ -1,0 +1,16 @@
+name: Invite contributors
+
+on:
+  pull_request:
+    types: [closed]
+
+jobs:
+  invite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: dessant/invite-contributors-action@v2
+        with:
+          github-token: ${{ secrets.PAT }}
+          comment: >
+            Thank you for your contribution!
+            You have been invited to join the organization.

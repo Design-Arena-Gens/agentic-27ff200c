@@ -1,0 +1,16 @@
+name: Auto Update Labeler
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-labeler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update labeler
+        uses: ja-he/auto-update-labeler@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

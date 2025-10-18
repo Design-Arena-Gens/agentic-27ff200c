@@ -1,0 +1,16 @@
+name: Update style guide
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-styleguide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update style guide
+        uses: ja-he/update-styleguide@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

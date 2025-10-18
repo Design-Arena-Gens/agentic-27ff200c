@@ -1,0 +1,16 @@
+name: Update topics
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-topics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update topics
+        uses: ja-he/update-topics@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

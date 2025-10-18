@@ -1,0 +1,19 @@
+name: Auto Close
+
+on:
+  issues:
+    types: [opened]
+  pull_request:
+    types: [opened]
+
+jobs:
+  auto-close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: dessant/auto-close-action@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          issue-close-message: >
+            This issue has been automatically closed.
+          pr-close-message: >
+            This pull request has been automatically closed.

@@ -1,0 +1,16 @@
+name: Update contributing
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-contributing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update contributing
+        uses: ja-he/update-contributing@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

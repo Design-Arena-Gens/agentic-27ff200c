@@ -1,0 +1,16 @@
+name: Auto Update Lint
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update lint
+        uses: ja-he/auto-update-lint@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

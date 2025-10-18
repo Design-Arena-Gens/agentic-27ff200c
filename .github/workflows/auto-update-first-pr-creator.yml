@@ -1,0 +1,16 @@
+name: Auto Update First PR Creator
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-first-pr-creator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update first-pr-creator
+        uses: ja-he/auto-update-first-pr-creator@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

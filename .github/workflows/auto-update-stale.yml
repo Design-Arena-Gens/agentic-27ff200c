@@ -1,0 +1,16 @@
+name: Auto Update Stale
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update stale
+        uses: ja-he/auto-update-stale@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

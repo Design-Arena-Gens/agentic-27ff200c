@@ -1,0 +1,16 @@
+name: Update pull request template
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-pull-request-template:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update pull request template
+        uses: ja-he/update-pull-request-template@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

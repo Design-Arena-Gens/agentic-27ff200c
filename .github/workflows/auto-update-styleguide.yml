@@ -1,0 +1,16 @@
+name: Auto Update Style Guide
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-styleguide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update style guide
+        uses: ja-he/auto-update-styleguide@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

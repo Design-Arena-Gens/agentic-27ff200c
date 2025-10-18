@@ -1,0 +1,15 @@
+name: Auto Label Milestone
+
+on:
+  issues:
+    types: [opened]
+  pull_request:
+    types: [opened]
+
+jobs:
+  auto-label-milestone:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: dessant/label-milestone-action@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}

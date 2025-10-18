@@ -1,0 +1,15 @@
+name: Auto Update
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+
+jobs:
+  auto-update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update
+        uses: ja-he/auto-update-action@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

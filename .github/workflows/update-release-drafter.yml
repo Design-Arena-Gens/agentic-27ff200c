@@ -1,0 +1,16 @@
+name: Update release drafter
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-release-drafter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update release drafter
+        uses: ja-he/update-release-drafter@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

@@ -1,0 +1,16 @@
+name: Auto Update Welcome
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-welcome:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update welcome
+        uses: ja-he/auto-update-welcome@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

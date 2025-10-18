@@ -1,0 +1,16 @@
+name: Contributors
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  contributors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Add contributor
+        uses: ja-he/add-contributor@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

@@ -1,0 +1,16 @@
+name: Auto Update First PR Reviewer
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-first-pr-reviewer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update first-pr-reviewer
+        uses: ja-he/auto-update-first-pr-reviewer@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

@@ -1,0 +1,16 @@
+name: Update support
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-support:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update support
+        uses: ja-he/update-support@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

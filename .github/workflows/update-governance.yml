@@ -1,0 +1,16 @@
+name: Update governance
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-governance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update governance
+        uses: ja-he/update-governance@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

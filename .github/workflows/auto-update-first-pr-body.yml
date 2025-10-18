@@ -1,0 +1,16 @@
+name: Auto Update First PR Body
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-first-pr-body:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update first-pr-body
+        uses: ja-he/auto-update-first-pr-body@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

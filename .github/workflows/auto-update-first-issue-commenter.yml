@@ -1,0 +1,16 @@
+name: Auto Update First Issue Commenter
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-first-issue-commenter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update first-issue-commenter
+        uses: ja-he/auto-update-first-issue-commenter@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

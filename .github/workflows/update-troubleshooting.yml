@@ -1,0 +1,16 @@
+name: Update troubleshooting
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-troubleshooting:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Update troubleshooting
+        uses: ja-he/update-troubleshooting@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

@@ -1,0 +1,16 @@
+name: Auto Update Discussion
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-discussion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update discussion
+        uses: ja-he/auto-update-discussion@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

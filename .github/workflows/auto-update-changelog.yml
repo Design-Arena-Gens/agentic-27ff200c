@@ -1,0 +1,16 @@
+name: Auto Update Changelog
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-changelog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update changelog
+        uses: ja-he/auto-update-changelog@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

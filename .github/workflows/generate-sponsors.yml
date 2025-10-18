@@ -1,0 +1,16 @@
+name: Generate sponsors
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate-sponsors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Generate sponsors
+        uses: ja-he/generate-sponsors@v1.0
+        with:
+          github-token: ${{ secrets.PAT }}

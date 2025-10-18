@@ -1,0 +1,16 @@
+name: Auto Assign Project
+
+on:
+  issues:
+    types: [opened]
+  pull_request:
+    types: [opened]
+
+jobs:
+  auto-assign-project:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: srggrs/assign-one-project-github-action@1.2.1
+        with:
+          project: 'https://github.com/users/gemini/projects/1'
+          github_token: ${{ secrets.PAT }}

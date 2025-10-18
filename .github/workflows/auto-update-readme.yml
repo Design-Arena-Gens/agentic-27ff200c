@@ -1,0 +1,16 @@
+name: Auto Update README
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update README
+        uses: ja-he/auto-update-readme@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

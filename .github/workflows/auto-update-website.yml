@@ -1,0 +1,16 @@
+name: Auto Update Website
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-website:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update website
+        uses: ja-he/auto-update-website@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}

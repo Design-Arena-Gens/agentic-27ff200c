@@ -1,0 +1,16 @@
+name: Auto Update Gitignore
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  auto-update-gitignore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Auto update gitignore
+        uses: ja-he/auto-update-gitignore@v1.0.0
+        with:
+          github-token: ${{ secrets.PAT }}
